@@ -1,10 +1,10 @@
 {
  "ligne": "4.0",
- "version": "4.0.29",
+ "version": "4.0.30",
  "date_version": "2026-12-04",
- "url": "https://github.com/fakone93/gestcom-maj/releases/download/v4.0.29/SoftMASTER-GESTCOM-Setup-v4.0.29.exe",
- "sha256": "b766d59ea390c425332f519e93f53bf496cae8fd6cce2b425d82b71e3a3853ec",
- "taille": 70543929,
- "notes": "mise a jour mode paiement sur la facture",
- "signature": "l1fLbhGX8FZWlVnayKtEYuVnNIkxloFCXCaA6jo60EMVXdbS9v7FuC53eS7S9oGnsU0coFdtOJl6vGnTajtuBg=="
+ "url": "https://github.com/fakone93/gestcom-maj/releases/download/v4.0.30/SoftMASTER-GESTCOM-Setup-v4.0.30.exe",
+ "sha256": "e85ceb386e7d1941bb5584d41398679672b32fbb43266f55bc8dfe8a894c5823",
+ "taille": 70552851,
+ "notes": "1re impression originale, toute réimpression marquée DUPLICATA, même numéro.case « Vente à l'exportation » ; EV et EA calculés, sans TVA (groupe D), bandeau EXPORTATION. Reste ET (pas de type acomptegroupe A/B/C/D sur la facture, défaut dans Paramètres, calcul sur le TTC, ajouté au net à payer, total à reverser dans Rapports.",
+ "signature": "tqUeYDTR3sIiE2FcoaXUFenB/BgIZ19p0MfBkVv+vP1j51gfU/cqU96nwH3UynIwdDKlYKVp/yGzCSAMf8TBDQ=="
 }
