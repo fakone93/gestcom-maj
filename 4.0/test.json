@@ -1,10 +1,10 @@
 {
  "ligne": "4.0",
- "version": "4.0.27",
+ "version": "4.0.29",
  "date_version": "2026-12-04",
- "url": "https://github.com/fakone93/gestcom-maj/releases/download/v4.0.27/SoftMASTER-GESTCOM-Setup-v4.0.27.exe",
- "sha256": "808377dfb49f5a7457d70efd19acc126daf49fde6aac7fc35fe61161e7ced59b",
- "taille": 70550706,
- "notes": "correction de enteur a la caisse et code article pas necessaire a la caisse",
- "signature": "jDc33sPMzh/V/rHT6coNdHzTEBHRWSnbOWARQlDkM9nQ8PHW/RhPRoHNrD2R6HOf3BKzyZCnCD9b9egFMfqJDA=="
+ "url": "https://github.com/fakone93/gestcom-maj/releases/download/v4.0.29/SoftMASTER-GESTCOM-Setup-v4.0.29.exe",
+ "sha256": "b766d59ea390c425332f519e93f53bf496cae8fd6cce2b425d82b71e3a3853ec",
+ "taille": 70543929,
+ "notes": "mise a jour mode paiement sur la facture",
+ "signature": "l1fLbhGX8FZWlVnayKtEYuVnNIkxloFCXCaA6jo60EMVXdbS9v7FuC53eS7S9oGnsU0coFdtOJl6vGnTajtuBg=="
 }
