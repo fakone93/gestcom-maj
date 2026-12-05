@@ -1,10 +1,10 @@
 {
  "ligne": "4.0",
- "version": "4.0.31",
+ "version": "4.0.33",
  "date_version": "2026-12-05",
- "url": "https://github.com/fakone93/gestcom-maj/releases/download/v4.0.31/SoftMASTER-GESTCOM-Setup-v4.0.31.exe",
- "sha256": "143e87f6c6fbac9a6e78d9ad86327cb7d009342c0d555b0ec6836bd1880255b3",
- "taille": 70556849,
- "notes": "Les BS revendeur validés apparaissent maintenant comme dette dans l'Échéancier impayés, dans la 4.0 multi-entreprises et dans la 3.48. Les tests passent sur les deux versions, uniquement sur des bases de test (pas votre base de production).",
- "signature": "naPzq5I8KYwGN13q1EuOCqGvsemiSsTjnGCrXdraCl7Fu2sltbSuSwxCYP2GtfVOt4D1KFB1fdMGNpqJMkIjCA=="
+ "url": "https://github.com/fakone93/gestcom-maj/releases/download/v4.0.33/SoftMASTER-GESTCOM-Setup-v4.0.33.exe",
+ "sha256": "0912293f3a3c2702062d0f2a4cb00ff0771845247391724af0bac3eb3fb9c560",
+ "taille": 70554683,
+ "notes": "Au règlement d'un dépôt, l'encaissement se fait maintenant tout seul selon ce que vous saisissez, dans la 4.0 et la 3.48. Les tests passent sur les deux versions, sur des bases de test uniquement",
+ "signature": "EmSjF+di7BPPkz2rzq1fx/DtlsP4yna4GTLfTNu5xmUfH1WzWisPpcihnG0antBdiy8VvtMS3vldXqEJHjoSDg=="
 }
