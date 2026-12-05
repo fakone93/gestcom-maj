@@ -1,10 +1,10 @@
 {
  "ligne": "4.0",
- "version": "4.0.30",
- "date_version": "2026-12-04",
- "url": "https://github.com/fakone93/gestcom-maj/releases/download/v4.0.30/SoftMASTER-GESTCOM-Setup-v4.0.30.exe",
- "sha256": "e85ceb386e7d1941bb5584d41398679672b32fbb43266f55bc8dfe8a894c5823",
- "taille": 70552851,
- "notes": "1re impression originale, toute réimpression marquée DUPLICATA, même numéro.case « Vente à l'exportation » ; EV et EA calculés, sans TVA (groupe D), bandeau EXPORTATION. Reste ET (pas de type acomptegroupe A/B/C/D sur la facture, défaut dans Paramètres, calcul sur le TTC, ajouté au net à payer, total à reverser dans Rapports.",
- "signature": "tqUeYDTR3sIiE2FcoaXUFenB/BgIZ19p0MfBkVv+vP1j51gfU/cqU96nwH3UynIwdDKlYKVp/yGzCSAMf8TBDQ=="
+ "version": "4.0.31",
+ "date_version": "2026-12-05",
+ "url": "https://github.com/fakone93/gestcom-maj/releases/download/v4.0.31/SoftMASTER-GESTCOM-Setup-v4.0.31.exe",
+ "sha256": "143e87f6c6fbac9a6e78d9ad86327cb7d009342c0d555b0ec6836bd1880255b3",
+ "taille": 70556849,
+ "notes": "Les BS revendeur validés apparaissent maintenant comme dette dans l'Échéancier impayés, dans la 4.0 multi-entreprises et dans la 3.48. Les tests passent sur les deux versions, uniquement sur des bases de test (pas votre base de production).",
+ "signature": "naPzq5I8KYwGN13q1EuOCqGvsemiSsTjnGCrXdraCl7Fu2sltbSuSwxCYP2GtfVOt4D1KFB1fdMGNpqJMkIjCA=="
 }
