@@ -1,10 +1,10 @@
 {
  "ligne": "4.0",
  "version": "4.0.41",
- "date_version": "2026-12-12",
- "url": "https://github.com/fakone93/gestcom-maj/releases/download/v4.0.41/SoftMASTER-GESTCOM-Setup-v4.0.41.exe",
- "sha256": "671c27921e721de2ae4d4750cbdbef8fb3fb27e4cb9a7fc7d0c2a0e78d816d7a",
- "taille": 70632696,
- "notes": "les fenêtres d'Achats fournisseurs : les boutons du bas restent entièrement visibles même sur un petit écran",
- "signature": "RITh5FWr+WGVFW3THOZAR0ldkG/3HOFoo6NgegLldfivHyM5Gv/cahFvl+BwPrUkbsN0+SZRLyJ98zzJkTZUAQ=="
+ "date_version": "2026-12-14",
+ "url": "https://softmasterbf.com/maj/fichiers/SoftMASTER-GESTCOM-Setup-v4.0.41.exe",
+ "sha256": "8b168ac37fc859d646a79496ff25bda5e603036b461307c5d0ee2e21f75f7320",
+ "taille": 70802003,
+ "notes": "correstion secure",
+ "signature": "feUSWRT6Ts69Yk89P7ZRPdbali87k6Nm6gc12PLoDk1wNCnbsbpX2WWm9Yq+Nqw7uo6XmgbtJiQawK5/CpNZCQ=="
 }
