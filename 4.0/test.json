@@ -1,10 +1,10 @@
 {
  "ligne": "4.0",
- "version": "4.0.42",
- "date_version": "2026-12-14",
- "url": "https://softmasterbf.com/maj/fichiers/SoftMASTER-GESTCOM-Setup-v4.0.42.exe",
- "sha256": "2037eae4e6c79e9a8c02a9fabff96c4f540a60ac0c59131583c309c0a0f0abe9",
- "taille": 69932079,
- "notes": "coreection",
- "signature": "cfYqUReu7Ps/OXnewIco5nCVSm6EeVVK9w68lVZpHe+THmMAzpCKr7HpHmap/b6iTbKOWmAD7Ph4Y8i8Kw9eDA=="
+ "version": "4.0.43",
+ "date_version": "2026-12-15",
+ "url": "https://github.com/fakone93/gestcom-maj/releases/download/v4.0.43/SoftMASTER-GESTCOM-Setup-v4.0.43.exe",
+ "sha256": "d2775b4866191f55419f8cdb4440b555c182e236f57d45f0f704cd8ad71beed5",
+ "taille": 69933103,
+ "notes": "nouveau artile",
+ "signature": "pd5Gmx2wZojv32el0a4/LzmDaBs8Ovj012b/83v+Nq/tT+w78nkt+3snn8XJUMq9nyK2Gxwg3CT+HRlSTz9kBA=="
 }
