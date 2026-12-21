@@ -1,10 +1,10 @@
 {
  "ligne": "4.0",
- "version": "4.0.50",
+ "version": "4.0.51",
  "date_version": "2026-12-21",
- "url": "https://github.com/fakone93/gestcom-maj/releases/download/v4.0.50/SoftMASTER-GESTCOM-Setup-v4.0.50.exe",
- "sha256": "37719f39592395509249da1cada5419737961569fb33564b17d7e914904f8e7b",
- "taille": 70257030,
- "notes": "client ecran",
- "signature": "lUaFbrdEJeCKZbPcHlxYutumfN4TnJH4anqr7xo2x59Lswu/P4qK2KcaXSiZJyrQKX8IX9QtS6qSSaEG5W3NDQ=="
+ "url": "https://github.com/fakone93/gestcom-maj/releases/download/v4.0.51/SoftMASTER-GESTCOM-Setup-v4.0.51.exe",
+ "sha256": "71980b77d5e3f161c564c9faa07b8ab25073a88e73dba348b7d170f1e5b746c5",
+ "taille": 70271156,
+ "notes": "Les codes-barres sont maintenant lisibles et la fiche article affiche le code-barre ou le QR",
+ "signature": "wCRibHNsDRwSFo092UWOi0cVuj0twMq8yDZcIgQPZ+8Q6t+v1H/fS+XN+HY3sHceeRmfgU73hQEccGlVX8m1Bw=="
 }
